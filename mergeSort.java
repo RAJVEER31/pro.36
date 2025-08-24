@@ -23,7 +23,7 @@ public class mergeSort {
         int[] temp = new int[right - left + 1];
         int i = left, j = mid + 1, k = 0;
         while (i <= mid && j <= right) {
-            if (nums[i] <= 2 * nums[j]) {
+            if (nums[i] >= 2 * nums[j]) {
                 temp[k++] = nums[i];
                 i++;
             }else{
